@@ -12,13 +12,13 @@ Android 桌面小工具：聖誕帽阿農在你的桌面上陪你，100 格透�
 
 ## 安裝
 
-1. 下載 Release 裡的 `AnonChristmasWidget-v1.7.apk`
+1. 下載 Release 裡的 `AnonChristmasWidget-v1.9.apk`
 2. 點開安裝，系統提示未知來源時允許本次安裝
 3. 長按桌面 → 小工具 → 阿農聖誕形象，拖到桌面
 
 需要 Android 8.0 以上。
 
-SHA-256: `b6b4b4b2fa57036c64335ecf652255e89325e4a7871d104cadb7a654922fad8e`
+SHA-256: `97dc303f309f70be20aa142dfc89798af20d8e239e20aecc9131160b5d6c236b`
 
 ## 聲明
 
