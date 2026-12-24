@@ -8,17 +8,17 @@ Android 桌面小工具：聖誕帽阿農在你的桌面上陪你，100 格透�
 - 零權限、不連網路、不收集任何資料
 - 2x2 大小，可自由縮放
 - 點小工具開啟 Muse App（未安裝則開啟設定頁）
-- App 內可切換閒置／工作兩種動畫
+- App 內可切換三種模式：起床（預設，醒來後進入閒置）、閒置、工作
 
 ## 安裝
 
-1. 下載 Release 裡的 `AnonChristmasWidget-v1.6.apk`
+1. 下載 Release 裡的 `AnonChristmasWidget-v1.7.apk`
 2. 點開安裝，系統提示未知來源時允許本次安裝
 3. 長按桌面 → 小工具 → 阿農聖誕形象，拖到桌面
 
 需要 Android 8.0 以上。
 
-SHA-256: `577109a8ffdacf55841b92e31afb717ae4ac8aac4edea0368eaad3a4a0f5992c`
+SHA-256: `b6b4b4b2fa57036c64335ecf652255e89325e4a7871d104cadb7a654922fad8e`
 
 ## 聲明
 
